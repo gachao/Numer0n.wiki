@@ -15,4 +15,8 @@ Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.py
 ３は「１２３」に含まれていて、一の位にあり桁も合っているため「EAT」（イート）<br>
 ８は「１２３」に含まれていないため関係なし。<br>相手は答えることになります。<br><br>
 
-* これを繰り返して、先に相手の数字を決めたほうが勝ちです。<br><br>
+* これを繰り返して、先に相手の数字を決めたほうが勝ちです。<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+# デバッグ用キーコード
+* ksf:自分をスキップ可能
+* pno:bite,eat操作
