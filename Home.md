@@ -20,3 +20,4 @@ Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.py
 # デバッグ用キーコード
 * ksf:自分をスキップ可能
 * pno:bite,eat操作
+* lp3:その後も実行("これは他と違って数字を選択可能")
