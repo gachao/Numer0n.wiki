@@ -1,5 +1,6 @@
-# ようこそ、Numer0nWIKIへ。ここでは、Numer0nのルールと仕組みを解説します。
+# ようこそ、Numer0nWIKIへ。ここでは、Numer0nのルールを解説します。
 Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
+また、このNumer0nは著作権はフリーです。
 # ルール
 * まず、スタートボタンを押して、自分の答えの数字を入れて、エンターを押します。この時、数字がかぶってはいけません。
 <br>例：<br>
@@ -14,5 +15,4 @@ Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.py
 ３は「１２３」に含まれていて、一の位にあり桁も合っているため「EAT」（イート）<br>
 ８は「１２３」に含まれていないため関係なし。<br>相手は答えることになります。<br><br>
 
-* これを繰り返して、先に相手の数字を決めたほうが勝ちです。
-
+* これを繰り返して、先に相手の数字を決めたほうが勝ちです。<br><br>
