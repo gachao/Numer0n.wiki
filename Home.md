@@ -13,7 +13,7 @@ Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.py
 例：相手の数字が「１２３」に対してB自分が「８１３」とコールした時<br>
 １は「１２３」に含まれているが十の位にはないため「bite」（バイト）<br>
 ３は「１２３」に含まれていて、一の位にあり桁も合っているため「eat」（イート）<br>
-８は「１２３」に含まれていないため関係なし。<br>この時、相手は1bite,1eatと答えることになります。答えることになります。<br><br>
+８は「１２３」に含まれていないため関係なし。<br>この時、相手は1bite,1eatと答えることになります。。<br><br>
 
 * これを繰り返して、先に相手の数字を決めたほうが勝ちです。<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
