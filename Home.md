@@ -1,6 +1,6 @@
 # ようこそ、Numer0nWIKIへ。ここでは、Numer0nのルールを解説します。
 Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
-また、このNumer0nは著作権はフリーです。
+また、この作品はGPLで保護されています。
 # ルール
 * まず、スタートボタンを押して、自分の答えの数字を入れて、エンターを押します。この時、数字がかぶってはいけません。
 <br>例：<br>
