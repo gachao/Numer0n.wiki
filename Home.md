@@ -1,5 +1,5 @@
 # ようこそ、Numer0nWIKIへ。ここでは、Numer0nのルールを解説します。
-Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
+Numer0n1.2.5は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
 また、この作品はGPLで保護されています。
 # ルール
 * まず、スタートボタンを押して、自分の答えの数字を入れて、エンターを押します。この時、数字がかぶってはいけません。
@@ -13,7 +13,7 @@ Numer0n1.2.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.py
 例：相手の数字が「１２３」に対してB自分が「８１３」とコールした時<br>
 １は「１２３」に含まれているが十の位にはないため「bite」（バイト）<br>
 ３は「１２３」に含まれていて、一の位にあり桁も合っているため「eat」（イート）<br>
-８は「１２３」に含まれていないため関係なし。<br>この時、相手は1bite,1eatと答えることになります。。<br><br>
+８は「１２３」に含まれていないため関係なし。<br>この時、相手は1bite,1eatと答えることになります。<br>ただし、このプログラムでは、自動で判定を行うため、考える必要はありません。<br><br>
 
 * これを繰り返して、先に相手の数字を決めたほうが勝ちです。<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
