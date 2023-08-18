@@ -1,6 +1,8 @@
 # ようこそ、Numer0nWIKIへ。ここでは、Numer0nのルールを解説します。
 Numer0n1.2.5は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
 また、この作品はGPLで保護されています。
+#Numer0nとは？
+Numer0nはフジテレビ系列のテレビ番組で行われていたゲームです。それを簡単にして、パソコンと対戦出来るようにしたのが、このプログラムです。
 # ルール
 * まず、スタートボタンを押して、自分の答えの数字を入れて、エンターを押します。この時、数字がかぶってはいけません。
 <br>例：<br>
