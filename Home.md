@@ -18,6 +18,8 @@ Numer0nはフジテレビ系列のテレビ番組で行われていたゲーム�
 ８は「１２３」に含まれていないため関係なし。<br>この時、相手は1bite,1eatと答えることになります。<br>ただし、このプログラムでは、自動で判定を行うため、考える必要はありません。<br><br>
 
 * これを繰り返して、先に相手の数字を決めたほうが勝ちです。
+# error:~と出た場合
+基本的には無視してもよいですが、<br>error:undefinedundefinedundefinedfraudulent-ans. stop this process<br>alert! plese stop this process! error:undf*3<br>などのエラーが出た場合は、もう一度リロードをして、それ以上実行しないでください。
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 # 仕組み
 コンソールの開き方：ctrl+shift+i
