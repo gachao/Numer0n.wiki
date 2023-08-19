@@ -1,5 +1,5 @@
 # ようこそ、Numer0nWIKIへ。ここでは、Numer0nのルールを解説します。
-Numer0n1.3.0は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
+Numer0n1.3.2は現在[https:///helloscp.pythonanywhere.com](https:///helloscp.pythonanywhere.com)で公開しています。
 また、この作品はGPLで保護されています。
 # Numer0nとは？
 Numer0nはフジテレビ系列のテレビ番組で行われていたゲームです。それを簡単にして、パソコンと対戦出来るようにしたのが、このプログラムです。
